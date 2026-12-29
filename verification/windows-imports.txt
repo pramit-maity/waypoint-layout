@@ -1,0 +1,10 @@
+layout.exe: PE32+ executable for MS Windows 5.02 (console), x86-64 (stripped to external PDB), 9 sections
+	DLL Name: kernel32.dll
+	DLL Name: KERNEL32.dll
+	DLL Name: msvcrt.dll
+	DLL Name: ntdll.dll
+	DLL Name: api-ms-win-core-synch-l1-2-0.dll
+	DLL Name: USERENV.dll
+	DLL Name: WS2_32.dll
+	DLL Name: bcryptprimitives.dll
+63d0a7e79d1784217100c12b63292b166ff94d8f3ec2fe167e6292567cf8df6e  layout.exe

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1208" height="818" viewBox="0 0 1208 818" font-family="Liberation Sans,Arial,sans-serif">
+<title>Layout inspection, 1152 by 666 CSS pixels</title>
+<defs><clipPath id="port"><rect width="1152" height="666"/></clipPath>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#304050"/></pattern></defs>
+<rect width="100%" height="100%" fill="#0c1522"/>
+<g transform="translate(28 24)" fill="none" stroke-width="2"><rect width="26" height="26" rx="3" stroke="#7ce4c7"/><path d="M0 9H26M10 9V26" stroke="#7ce4c7"/></g>
+<text x="66" y="43" font-size="18" font-weight="bold" fill="#f0f7ff">Layout map</text>
+<text x="1180" y="42" text-anchor="end" font-size="13" font-family="Liberation Mono,monospace" fill="#a6bbcf">1152 × 666 px</text>
+<g transform="translate(28 72)">
+<rect width="1152" height="666" fill="#101e2d" stroke="#3a5065"/>
+<rect width="1152" height="666" fill="url(#dots)"/>
+<g clip-path="url(#port)"><rect x="57.594" y="32.000" width="1036.797" height="579.312" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.78"><title>main#log · block · 1036.8 × 579.3 at 57.6, 32.0</title></rect>
+<rect x="57.594" y="32.000" width="1036.797" height="51.000" fill="#62e3bf" fill-opacity=".032" stroke="#62e3bf" stroke-opacity="0.78"><title>header#mast · flex · 1036.8 × 51.0 at 57.6, 32.0</title></rect>
+<rect x="57.594" y="39.000" width="171.625" height="20.000" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.26"><title>b · block · 171.6 × 20.0 at 57.6, 39.0</title></rect>
+<rect x="1025.594" y="32.000" width="68.812" height="34.000" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.26"><title>div · block · 68.8 × 34.0 at 1025.6, 32.0</title></rect>
+<rect x="57.594" y="108.000" width="1036.797" height="64.516" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.78"><title>h1#title · block · 1036.8 × 64.5 at 57.6, 108.0</title></rect>
+<rect x="57.594" y="180.516" width="1036.797" height="23.203" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.78"><title>p#summary · block · 1036.8 × 23.2 at 57.6, 180.5</title></rect>
+<rect x="57.594" y="227.719" width="1036.797" height="86.000" fill="#62e3bf" fill-opacity=".032" stroke="#62e3bf" stroke-opacity="0.78"><title>section#conditions · flex · 1036.8 × 86.0 at 57.6, 227.7</title></rect>
+<rect x="57.594" y="227.719" width="250.203" height="86.000" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.78"><title>div#sunset · block · 250.2 × 86.0 at 57.6, 227.7</title></rect>
+<rect x="76.594" y="242.719" width="212.203" height="20.000" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.26"><title>h3 · block · 212.2 × 20.0 at 76.6, 242.7</title></rect>
+<rect x="76.594" y="262.719" width="212.203" height="36.000" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.26"><title>p · block · 212.2 × 36.0 at 76.6, 262.7</title></rect>
+<rect x="319.797" y="227.719" width="250.203" height="86.000" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.78"><title>div#cloud · block · 250.2 × 86.0 at 319.8, 227.7</title></rect>
+<rect x="338.797" y="242.719" width="212.203" height="20.000" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.26"><title>h3 · block · 212.2 × 20.0 at 338.8, 242.7</title></rect>
+<rect x="338.797" y="262.719" width="212.203" height="36.000" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.26"><title>p · block · 212.2 × 36.0 at 338.8, 262.7</title></rect>
+<rect x="582.000" y="227.719" width="250.203" height="86.000" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.78"><title>div#wind · block · 250.2 × 86.0 at 582.0, 227.7</title></rect>
+<rect x="601.000" y="242.719" width="212.203" height="20.000" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.26"><title>h3 · block · 212.2 × 20.0 at 601.0, 242.7</title></rect>
+<rect x="601.000" y="262.719" width="212.203" height="36.000" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.26"><title>p · block · 212.2 × 36.0 at 601.0, 262.7</title></rect>
+<rect x="844.203" y="227.719" width="250.203" height="86.000" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.78"><title>div#moon · block · 250.2 × 86.0 at 844.2, 227.7</title></rect>
+<rect x="863.203" y="242.719" width="212.203" height="20.000" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.26"><title>h3 · block · 212.2 × 20.0 at 863.2, 242.7</title></rect>
+<rect x="863.203" y="262.719" width="212.203" height="36.000" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.26"><title>p · block · 212.2 × 36.0 at 863.2, 262.7</title></rect>
+<rect x="57.594" y="345.719" width="1036.797" height="206.594" fill="#ffbf70" fill-opacity=".032" stroke="#ffbf70" stroke-opacity="0.78"><title>div#plan · grid · 1036.8 × 206.6 at 57.6, 345.7</title></rect>
+<rect x="57.594" y="345.719" width="630.609" height="206.594" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.78"><title>div#schedule · block · 630.6 × 206.6 at 57.6, 345.7</title></rect>
+<rect x="57.594" y="345.719" width="630.609" height="28.000" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.26"><title>h2 · block · 630.6 × 28.0 at 57.6, 345.7</title></rect>
+<rect x="57.594" y="383.719" width="630.609" height="56.203" fill="#62e3bf" fill-opacity=".032" stroke="#62e3bf" stroke-opacity="0.78"><title>article#one · flex · 630.6 × 56.2 at 57.6, 383.7</title></rect>
+<rect x="65.594" y="402.312" width="39.000" height="20.000" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.26"><title>time · block · 39.0 × 20.0 at 65.6, 402.3</title></rect>
+<rect x="555.703" y="400.719" width="124.516" height="23.203" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.26"><title>p · block · 124.5 × 23.2 at 555.7, 400.7</title></rect>
+<rect x="57.594" y="439.906" width="630.609" height="56.203" fill="#62e3bf" fill-opacity=".032" stroke="#62e3bf" stroke-opacity="0.78"><title>article#two · flex · 630.6 × 56.2 at 57.6, 439.9</title></rect>
+<rect x="65.594" y="458.516" width="39.000" height="20.000" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.26"><title>time · block · 39.0 × 20.0 at 65.6, 458.5</title></rect>
+<rect x="504.969" y="456.906" width="175.250" height="23.203" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.26"><title>p · block · 175.2 × 23.2 at 505.0, 456.9</title></rect>
+<rect x="57.594" y="496.109" width="630.609" height="56.203" fill="#62e3bf" fill-opacity=".032" stroke="#62e3bf" stroke-opacity="0.78"><title>article#three · flex · 630.6 × 56.2 at 57.6, 496.1</title></rect>
+<rect x="65.594" y="514.719" width="39.000" height="20.000" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.26"><title>time · block · 39.0 × 20.0 at 65.6, 514.7</title></rect>
+<rect x="514.500" y="513.109" width="165.719" height="23.203" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.26"><title>p · block · 165.7 × 23.2 at 514.5, 513.1</title></rect>
+<rect x="712.219" y="345.719" width="382.188" height="206.594" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.78"><title>aside#notes · block · 382.2 × 206.6 at 712.2, 345.7</title></rect>
+<rect x="735.219" y="368.719" width="336.188" height="28.000" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.26"><title>h2 · block · 336.2 × 28.0 at 735.2, 368.7</title></rect>
+<rect x="735.219" y="408.719" width="336.188" height="46.406" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.26"><title>p · block · 336.2 × 46.4 at 735.2, 408.7</title></rect>
+<rect x="735.219" y="467.109" width="336.188" height="46.406" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.26"><title>p · block · 336.2 × 46.4 at 735.2, 467.1</title></rect>
+<rect x="57.594" y="576.312" width="1036.797" height="35.000" fill="#62e3bf" fill-opacity=".032" stroke="#62e3bf" stroke-opacity="0.78"><title>footer#station · flex · 1036.8 × 35.0 at 57.6, 576.3</title></rect>
+<rect x="57.594" y="591.312" width="70.219" height="20.000" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.26"><title>span · block · 70.2 × 20.0 at 57.6, 591.3</title></rect>
+<rect x="953.984" y="591.312" width="140.422" height="20.000" fill="#85aefa" fill-opacity=".032" stroke="#85aefa" stroke-opacity="0.26"><title>span · block · 140.4 × 20.0 at 954.0, 591.3</title></rect>
+<g transform="matrix(1 0 0 1 0 0)">
+<path d="M57.59375 52h171.6279296875" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="57.59375" y="52" direction="ltr" fill="#f5f9ff" font-size="13" textLength="171.6279296875" lengthAdjust="spacingAndGlyphs">HIGH RIDGE OBSERVATORY</text>
+</g><g transform="matrix(1 0 0 1 0 0)">
+<path d="M1036.59375 52h46.8076171875" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="1036.59375" y="52" direction="ltr" fill="#f5f9ff" font-size="13" textLength="46.8076171875" lengthAdjust="spacingAndGlyphs">LOG 06</text>
+</g><g transform="matrix(1 0 0 1 0 0)">
+<path d="M57.59375 159h587.0248413085938" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="57.59375" y="159" direction="ltr" fill="#f5f9ff" font-size="57.6" textLength="587.0248413085938" lengthAdjust="spacingAndGlyphs">A clear night on the ridge</text>
+</g><g transform="matrix(1 0 0 1 0 0)">
+<path d="M57.59375 197.515625h374.40625" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="57.59375" y="197.515625" direction="ltr" fill="#f5f9ff" font-size="16" textLength="374.40625" lengthAdjust="spacingAndGlyphs">Observing plan for the east dome. All times are local.</text>
+</g><g transform="matrix(1 0 0 1 0 0)">
+<path d="M76.59375 255.71875h46.8076171875" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="76.59375" y="255.71875" direction="ltr" fill="#f5f9ff" font-size="13" textLength="46.8076171875" lengthAdjust="spacingAndGlyphs">SUNSET</text>
+</g><g transform="matrix(1 0 0 1 0 0)">
+<path d="M76.59375 289.71875h65.0634765625" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="76.59375" y="289.71875" direction="ltr" fill="#f5f9ff" font-size="26" textLength="65.0634765625" lengthAdjust="spacingAndGlyphs">17:24</text>
+</g><g transform="matrix(1 0 0 1 0 0)">
+<path d="M338.796875 255.71875h85.81396484375" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="338.796875" y="255.71875" direction="ltr" fill="#f5f9ff" font-size="13" textLength="85.81396484375" lengthAdjust="spacingAndGlyphs">CLOUD COVER</text>
+</g><g transform="matrix(1 0 0 1 0 0)">
+<path d="M338.796875 289.71875h37.578125" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="338.796875" y="289.71875" direction="ltr" fill="#f5f9ff" font-size="26" textLength="37.578125" lengthAdjust="spacingAndGlyphs">4%</text>
+</g><g transform="matrix(1 0 0 1 0 0)">
+<path d="M601 255.71875h31.205078125" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="601" y="255.71875" direction="ltr" fill="#f5f9ff" font-size="13" textLength="31.205078125" lengthAdjust="spacingAndGlyphs">WIND</text>
+</g><g transform="matrix(1 0 0 1 0 0)">
+<path d="M601 289.71875h78.025390625" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="601" y="289.71875" direction="ltr" fill="#f5f9ff" font-size="26" textLength="78.025390625" lengthAdjust="spacingAndGlyphs">8 km/h</text>
+</g><g transform="matrix(1 0 0 1 0 0)">
+<path d="M863.203125 255.71875h62.41015625" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="863.203125" y="255.71875" direction="ltr" fill="#f5f9ff" font-size="13" textLength="62.41015625" lengthAdjust="spacingAndGlyphs">MOONRISE</text>
+</g><g transform="matrix(1 0 0 1 0 0)">
+<path d="M863.203125 289.71875h65.0634765625" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="863.203125" y="289.71875" direction="ltr" fill="#f5f9ff" font-size="26" textLength="65.0634765625" lengthAdjust="spacingAndGlyphs">23:41</text>
+</g><g transform="matrix(1 0 0 1 0 0)">
+<path d="M57.59375 366.71875h206.69921875" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="57.59375" y="366.71875" direction="ltr" fill="#f5f9ff" font-size="20" textLength="206.69921875" lengthAdjust="spacingAndGlyphs">Observation windows</text>
+</g><g transform="matrix(1 0 0 1 0 0)">
+<path d="M65.59375 415.3125h39.00634765625" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="65.59375" y="415.3125" direction="ltr" fill="#f5f9ff" font-size="13" textLength="39.00634765625" lengthAdjust="spacingAndGlyphs">18:30</text>
+</g><g transform="matrix(1 0 0 1 0 0)">
+<path d="M555.703125 417.71875h124.515625" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="555.703125" y="417.71875" direction="ltr" fill="#f5f9ff" font-size="16" textLength="124.515625" lengthAdjust="spacingAndGlyphs">Focus on Capella</text>
+</g><g transform="matrix(1 0 0 1 0 0)">
+<path d="M65.59375 471.515625h39.00634765625" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="65.59375" y="471.515625" direction="ltr" fill="#f5f9ff" font-size="13" textLength="39.00634765625" lengthAdjust="spacingAndGlyphs">19:15</text>
+</g><g transform="matrix(1 0 0 1 0 0)">
+<path d="M504.96875 473.90625h175.2421875" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="504.96875" y="473.90625" direction="ltr" fill="#f5f9ff" font-size="16" textLength="175.2421875" lengthAdjust="spacingAndGlyphs">Photograph the Pleiades</text>
+</g><g transform="matrix(1 0 0 1 0 0)">
+<path d="M65.59375 527.71875h39.00634765625" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="65.59375" y="527.71875" direction="ltr" fill="#f5f9ff" font-size="13" textLength="39.00634765625" lengthAdjust="spacingAndGlyphs">21:40</text>
+</g><g transform="matrix(1 0 0 1 0 0)">
+<path d="M514.5 530.109375h165.7109375" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="514.5" y="530.109375" direction="ltr" fill="#f5f9ff" font-size="16" textLength="165.7109375" lengthAdjust="spacingAndGlyphs">Trace the Orion Nebula</text>
+</g><g transform="matrix(1 0 0 1 0 0)">
+<path d="M735.21875 389.71875h105.56640625" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="735.21875" y="389.71875" direction="ltr" fill="#f5f9ff" font-size="20" textLength="105.56640625" lengthAdjust="spacingAndGlyphs">Field notes</text>
+</g><g transform="matrix(1 0 0 1 0 0)">
+<path d="M735.21875 425.71875h323.4453125" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="735.21875" y="425.71875" direction="ltr" fill="#f5f9ff" font-size="16" textLength="323.4453125" lengthAdjust="spacingAndGlyphs">Set the tripod on the north platform. The trees</text>
+<path d="M735.21875 448.71875h163.6484375" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="735.21875" y="448.71875" direction="ltr" fill="#f5f9ff" font-size="16" textLength="163.6484375" lengthAdjust="spacingAndGlyphs">clear the horizon there.</text>
+</g><g transform="matrix(1 0 0 1 0 0)">
+<path d="M735.21875 484.109375h301.5234375" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="735.21875" y="484.109375" direction="ltr" fill="#f5f9ff" font-size="16" textLength="301.5234375" lengthAdjust="spacingAndGlyphs">Take a second set of exposures before the</text>
+<path d="M735.21875 507.109375h82.6953125" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="735.21875" y="507.109375" direction="ltr" fill="#f5f9ff" font-size="16" textLength="82.6953125" lengthAdjust="spacingAndGlyphs">Moon rises.</text>
+</g><g transform="matrix(1 0 0 1 0 0)">
+<path d="M57.59375 604.3125h70.21142578125" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="57.59375" y="604.3125" direction="ltr" fill="#f5f9ff" font-size="13" textLength="70.21142578125" lengthAdjust="spacingAndGlyphs">EAST DOME</text>
+</g><g transform="matrix(1 0 0 1 0 0)">
+<path d="M953.984375 604.3125h140.4228515625" stroke="#e69bd6" stroke-opacity=".64" stroke-dasharray="3 3"/><text x="953.984375" y="604.3125" direction="ltr" fill="#f5f9ff" font-size="13" textLength="140.4228515625" lengthAdjust="spacingAndGlyphs">REFLECTOR / 250 MM</text>
+</g></g></g><g transform="translate(28 790)"><circle r="4" cx="5" cy="-4" fill="#85aefa"/><text x="18" font-size="13" fill="#85aefa">Box</text></g>
+<g transform="translate(97 790)"><circle r="4" cx="5" cy="-4" fill="#62e3bf"/><text x="18" font-size="13" fill="#62e3bf">Flex</text></g>
+<g transform="translate(175 790)"><circle r="4" cx="5" cy="-4" fill="#ffbf70"/><text x="18" font-size="13" fill="#ffbf70">Grid</text></g>
+<g transform="translate(250 790)"><circle r="4" cx="5" cy="-4" fill="#e69bd6"/><text x="18" font-size="13" fill="#e69bd6">Baseline</text></g>
+<text x="1180" y="790" text-anchor="end" font-size="13" fill="#b5c8dc">40 boxes  /  26 lines</text>
+</svg>

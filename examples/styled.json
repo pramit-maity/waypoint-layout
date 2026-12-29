@@ -1,0 +1,14 @@
+{
+  "view": {"width": 800, "height": 460},
+  "css": "body{margin:0;font:18px/25px sans-serif} img{display:block;width:100%;height:auto} @media(max-width:500px){#feature{display:block}}",
+  "images": {"photo":{"width": 1600,"height": 900}},
+  "tree": {
+    "tag": "main", "id": "feature", "style": {"padding":"18px"},
+    "children": [
+      {"tag":"h1", "text":"Field report", "id":"title"},
+      {"tag":"div","style":{"display":"grid","grid-template-columns":"1fr 2fr","gap":"24px"},
+       "children":[{"tag":"img","id":"photo","attributes":{"alt":"Observation deck"}},
+                   {"tag":"p","id":"caption","text":"A view of the east dome above the tree line. The decoder supplied the photo dimensions."}]}
+    ]
+  }
+}
