@@ -1,0 +1,43 @@
+[package]
+name = "browser-layout"
+version = "0.5.0"
+edition = "2024"
+rust-version = "1.96"
+description = "Standalone browser layout, line metrics and box geometry"
+publish = false
+
+[[bin]]
+name = "layout"
+path = "src/main.rs"
+
+[dependencies]
+blitz-dom = { version = "=0.3.0-beta.8", default-features = false, features = ["floats", "writing-mode", "complex-scripts", "text-transform-icu", "svg"] }
+blitz-html = { version = "=0.3.0-beta.8", default-features = false }
+blitz-traits = "=0.3.0-beta.8"
+parley = { version = "0.14", default-features = false, features = ["std"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+taffy = { version = "0.17", default-features = false }
+kurbo = "0.13"
+
+[dev-dependencies]
+tungstenite = "0.28"
+
+[profile.release]
+strip = true
+opt-level = 2
+codegen-units = 32
+[profile.release.package.stylo]
+opt-level = 1
+codegen-units = 128
+[profile.dev]
+debug = 0
+
+
+[patch.crates-io]
+stylo = { path = "vendor/stylo" }
+blitz-dom = {path="vendor/blitz-dom"}
+taffy = {path="vendor/taffy"}
+stylo_taffy = {path="vendor/stylo_taffy"}
+parley = { path = "vendor/parley" }
