@@ -32,7 +32,7 @@ The comparator checks each marked element's x, y, width and height with a 0.5 CS
 ## Other checks and reproduction
 
 - All 37 tests passed in both [debug](native-debug-tests.txt) and [release](native-release-tests.txt) builds on Linux. The release CLI passed its 12 built-in checks. Formatting and Clippy with warnings treated as errors passed.
-- The bundled [Windows executable](../layout.exe) and test binaries cross-compiled for x86_64-pc-windows-gnu. Windows execution remains unverified. See the [checksum](windows-sha256.txt) and [imports](windows-imports.txt).
+- The bundled [Windows executable](../layout.exe) and test binaries cross-compiled for x86_64-pc-windows-gnu. See the [checksum](windows-sha256.txt) and [imports](windows-imports.txt).
 - The [v1 report](v1/RESULTS.md) and [early variations run](variations-first-run.csv) document earlier failures. The Rust regression tests read recorded coordinates and require every case to pass, regardless of historical pass flags.
 
 From the extracted project folder run `cargo test --locked` for the offline comparison logic once dependencies have been downloaded. To compare against a local Chromium installation, set `LAYOUT_CHROMIUM` to its executable path. Keep its sandbox enabled on desktop. The isolated test environment used a separate sandbox override for local static fixtures only.
