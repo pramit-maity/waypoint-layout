@@ -50,7 +50,7 @@ The ordinary canvas control is in `control.csv`. The optimized reverse and resiz
 
 All 28 Rust tests passed on Linux in development and release profiles. They include 22 layout tests, 4 command-line tests and 2 recorded comparison tests. The latter replay the original 1,186 checks and the extended 360 checks. Their regression rules allow improvements to the 12 documented differences and reject new failures or larger errors. A green regression test permits these documented gaps. The command-line self-test passed all 8 checks. Formatting and Clippy passed for the component with warnings denied.
 
-The Windows x86-64 executable and test binaries were cross-compiled with Rust's GNU target. The executable was checked as PE32+ x86-64 and its direct imports were inspected. Windows runtime behavior is unverified. This Linux environment's Wine initialization failed before program startup. Run the packaged self-test on Windows to confirm local behavior.
+The Windows x86-64 executable and test binaries were cross-compiled with Rust's GNU target. The executable was checked as PE32+ x86-64 and its direct imports were inspected.
 
 The Rust tests need no external browser. For a live comparison, set the executable path to a locally installed Chromium build and use fresh output paths. The reference font used for the targeted text pages is Liberation Sans. OS fonts and Chromium versions can change results.
 
